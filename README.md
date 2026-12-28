@@ -14,7 +14,7 @@ A minimal, standalone Python CLI and module that reads public **view** (plus **l
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/threads-public-views.git
+git clone https://github.com/tonsnguyen/threads-public-views.git
 cd threads-public-views
 pip install -r requirements.txt
 playwright install chromium
