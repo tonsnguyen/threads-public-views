@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.csv
+*.json
+.env
+.venv/
+*.log
+cookies*
+storage_state*
